@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genratio"
+version = "0.1.0"
+description = "GenRatio — Telegram-бот генерации изображений (SDXL + LoRA)"
+requires-python = ">=3.10"
+dependencies = [
+    "aiogram>=3.0",
+    "python-dotenv",
+    "psutil",
+    "Pillow",
+    "torch",
+    "diffusers",
+    "transformers",
+    "safetensors",
+    "numpy",
+]
+
+[tool.setuptools]
+
+packages = ["bot", "generator"]
+
+[project.scripts]
+genratio-bot = "bot.main:main"
+genratio-migrate = "bot.storage.migrate:main"

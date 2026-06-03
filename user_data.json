@@ -1,0 +1,563 @@
+{
+  "876139690": {
+    "model": "animagineXL40_v4Opt",
+    "generations": [
+      {
+        "id": "ee2cda7a",
+        "timestamp": "2026-05-07T01:39:05.447257",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "472f0765",
+        "timestamp": "2026-05-07T01:38:14.344116",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "f7f874c5",
+        "timestamp": "2026-05-07T01:36:42.494252",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "d318e52f",
+        "timestamp": "2026-05-07T01:35:24.603897",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "6de48786",
+        "timestamp": "2026-05-07T01:31:12.278856",
+        "prompt": null,
+        "model": "dreamshaperXL_lightning"
+      },
+      {
+        "id": "add6c112",
+        "timestamp": "2026-05-07T01:30:54.454281",
+        "prompt": null,
+        "model": "dreamshaperXL_lightning"
+      },
+      {
+        "id": "ce6bded3",
+        "timestamp": "2026-05-07T01:30:31.159256",
+        "prompt": null,
+        "model": "dreamshaperXL_lightning"
+      },
+      {
+        "id": "cb295f77",
+        "timestamp": "2026-05-07T01:27:04.873581",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "5c2499ae",
+        "timestamp": "2026-05-07T01:25:18.994462",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "1b11467e",
+        "timestamp": "2026-05-07T01:24:36.953917",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "8e5818a3",
+        "timestamp": "2026-05-04T21:10:45.007370",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "fed61654",
+        "timestamp": "2026-05-04T21:08:44.944572",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "442b87a5",
+        "timestamp": "2026-05-04T21:08:06.913598",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "118b8c09",
+        "timestamp": "2026-05-04T21:07:31.527190",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "17f16b27",
+        "timestamp": "2026-05-04T19:32:34.110331",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "297e87c5",
+        "timestamp": "2026-05-04T19:27:58.379606",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "fa48a7e8",
+        "timestamp": "2026-05-04T19:25:59.463394",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "07aaa3bb",
+        "timestamp": "2026-05-04T19:21:28.706319",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "b2fa6595",
+        "timestamp": "2026-05-04T19:19:59.336285",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "7d14031d",
+        "timestamp": "2026-05-04T19:09:21.836698",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "f1deb49b",
+        "timestamp": "2026-05-04T18:09:23.422768",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "13505df9",
+        "timestamp": "2026-05-04T18:07:40.962362",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "ab9257ca",
+        "timestamp": "2026-05-04T18:05:21.964358",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "3e44382d",
+        "timestamp": "2026-05-04T18:03:28.609424",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "7661a23b",
+        "timestamp": "2026-04-18T15:39:23.433984",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "19e04244",
+        "timestamp": "2026-04-18T15:35:13.598204",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "f2f50440",
+        "timestamp": "2026-04-18T15:26:39.583452",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "5e99524b",
+        "timestamp": "2026-04-18T15:19:34.923758",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "d160251c",
+        "timestamp": "2026-04-18T15:00:50.417103",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "6e7f7016",
+        "timestamp": "2026-04-18T14:05:13.712981",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "2db23a51",
+        "timestamp": "2026-04-18T14:03:51.406131",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "540dca00",
+        "timestamp": "2026-04-18T14:02:34.176935",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "d33ec485",
+        "timestamp": "2026-04-18T14:01:51.336470",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "24bbd271",
+        "timestamp": "2026-04-18T14:00:42.979148",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "2c0b3083",
+        "timestamp": "2026-04-18T01:18:30.986071",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "f8b2e5ad",
+        "timestamp": "2026-04-18T01:18:00.229983",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "4d13f807",
+        "timestamp": "2026-04-18T00:35:14.750011",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "7267c287",
+        "timestamp": "2026-04-18T00:30:21.345892",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "fc197c0a",
+        "timestamp": "2026-04-18T00:27:15.338104",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "c96677e0",
+        "timestamp": "2026-04-18T00:25:15.212390",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "c1abec72",
+        "timestamp": "2026-04-18T00:23:29.454678",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "6a90ce5a",
+        "timestamp": "2026-04-17T23:25:38.734609",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "932aa176",
+        "timestamp": "2026-04-17T22:51:57.631372",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "81e934e6",
+        "timestamp": "2026-04-17T22:42:10.702194",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "3aad05c7",
+        "timestamp": "2026-04-17T22:39:16.950614",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "88037d66",
+        "timestamp": "2026-04-17T22:38:37.788444",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "be28e7f2",
+        "timestamp": "2026-04-17T22:34:39.166605",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "32db1315",
+        "timestamp": "2026-04-17T22:28:57.462908",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "79e4ae37",
+        "timestamp": "2026-04-17T22:06:47.863687",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "96bef0ae",
+        "timestamp": "2026-04-17T22:05:16.023323",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      }
+    ],
+    "selected_loras": []
+  },
+  "501713909": {
+    "generations": [
+      {
+        "id": "ff2a1d96",
+        "timestamp": "2025-12-21T00:52:49.819083",
+        "prompt": null,
+        "model": "juggernautXL"
+      }
+    ],
+    "model": "animaPencilXL"
+  },
+  "693018091": {
+    "generations": [
+      {
+        "id": "3ab23663",
+        "timestamp": "2025-12-21T01:38:06.421083",
+        "prompt": null,
+        "model": "juggernautXL"
+      }
+    ]
+  },
+  "1248715302": {
+    "model": "juggernautXL",
+    "generations": [
+      {
+        "id": "e4a86fc9",
+        "timestamp": "2025-12-21T02:02:44.684313",
+        "prompt": null,
+        "model": "juggernautXL"
+      },
+      {
+        "id": "21427961",
+        "timestamp": "2025-12-21T02:01:56.316610",
+        "prompt": null,
+        "model": "animaPencilXL"
+      },
+      {
+        "id": "b38663ee",
+        "timestamp": "2025-12-21T02:00:09.671744",
+        "prompt": null,
+        "model": "illustriousXL"
+      }
+    ]
+  },
+  "650028121": {
+    "model": "juggernautXL",
+    "generations": [
+      {
+        "id": "cc5faf2a",
+        "timestamp": "2025-12-21T15:00:24.258614",
+        "prompt": null,
+        "model": "juggernautXL"
+      },
+      {
+        "id": "e115cc78",
+        "timestamp": "2025-12-21T14:54:27.834457",
+        "prompt": null,
+        "model": "juggernautXL"
+      },
+      {
+        "id": "6a11a427",
+        "timestamp": "2025-12-21T14:52:47.887880",
+        "prompt": null,
+        "model": "illustriousXL"
+      }
+    ]
+  },
+  "1247071256": {
+    "generations": [
+      {
+        "id": "bbccc87e",
+        "timestamp": "2025-12-27T17:39:13.137575",
+        "prompt": null,
+        "model": "juggernautXL"
+      }
+    ]
+  },
+  "1295223298": {
+    "model": "animagineXL40_v4Opt",
+    "generations": [
+      {
+        "id": "f263c071",
+        "timestamp": "2026-04-04T22:51:46.632001",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "b5978d3a",
+        "timestamp": "2026-04-04T22:50:03.932722",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "9293c3be",
+        "timestamp": "2026-04-04T22:49:22.990996",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "106c9ed6",
+        "timestamp": "2026-04-04T22:45:56.039539",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "8f8ea40b",
+        "timestamp": "2026-04-04T22:44:51.077302",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "d5c6dd33",
+        "timestamp": "2026-04-04T22:43:52.357203",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "6ab13bc4",
+        "timestamp": "2026-04-04T22:42:58.131188",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "cd6edfbc",
+        "timestamp": "2026-04-04T22:13:18.785220",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "9925c0b0",
+        "timestamp": "2026-04-04T22:10:11.374429",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "7a0a3f87",
+        "timestamp": "2026-04-04T22:07:50.661620",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "324223de",
+        "timestamp": "2026-04-04T22:06:43.455788",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "d6444c6f",
+        "timestamp": "2026-04-04T22:03:40.914713",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "8b48d75a",
+        "timestamp": "2026-04-04T22:00:36.699269",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "ebeaa04e",
+        "timestamp": "2026-04-04T21:50:38.213387",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "d21d2cf1",
+        "timestamp": "2026-04-04T21:48:22.291206",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "e9a6c098",
+        "timestamp": "2026-04-04T21:46:31.747867",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "076e2afc",
+        "timestamp": "2026-04-04T21:45:19.944359",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "c947e93e",
+        "timestamp": "2026-04-04T21:42:23.456404",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "b92a4c19",
+        "timestamp": "2026-04-04T21:40:53.324401",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "aa88426e",
+        "timestamp": "2026-04-04T21:28:20.522127",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "b244c242",
+        "timestamp": "2026-04-04T21:25:31.798262",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "b8d52c93",
+        "timestamp": "2026-04-04T21:20:30.299132",
+        "prompt": null,
+        "model": "illustriousRealismBy_v10"
+      },
+      {
+        "id": "ebc75cf8",
+        "timestamp": "2026-04-04T20:00:18.381669",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "91ffc81e",
+        "timestamp": "2026-04-04T19:09:54.640992",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      },
+      {
+        "id": "d689aca6",
+        "timestamp": "2026-04-04T19:07:15.180081",
+        "prompt": null,
+        "model": "juggernautXL_ragnarok"
+      }
+    ]
+  },
+  "800178522": {
+    "model": "animagineXL40_v4Opt",
+    "generations": [
+      {
+        "id": "9b66c6b5",
+        "timestamp": "2026-05-04T21:24:29.103235",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "3e7e1031",
+        "timestamp": "2026-05-04T21:13:39.303802",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      },
+      {
+        "id": "26356472",
+        "timestamp": "2026-05-04T21:03:44.273698",
+        "prompt": null,
+        "model": "animagineXL40_v4Opt"
+      }
+    ]
+  }
+}
