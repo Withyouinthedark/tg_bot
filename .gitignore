@@ -1,0 +1,26 @@
+# Секреты
+config.env
+.env
+
+# Данные и артефакты
+data/*.db
+data/*.db-journal
+outputs/
+temp/
+logs/
+*.log
+
+# Модели и веса (большие бинарники)
+models/*.safetensors
+models/loras/*.safetensors
+models/loras_metadata.json
+lora_train_data/
+lora_requests/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
